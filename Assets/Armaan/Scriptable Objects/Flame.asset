@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ccbb2d71eeb45e191731c444c7a4fe, type: 3}
+  m_Name: Flame
+  m_EditorClassIdentifier: 
+  id: flame
+  displayName: Flame
+  icon: {fileID: 21300000, guid: f31185876646c4095a85cf5c0e089160, type: 3}
+  prefab: {fileID: 2094977008636117058, guid: 0acb14fe0963445cea3eb92b052a7f51, type: 3}
+  notDroppable: 1
+  equippedPos: {x: 0.212, y: -0.478, z: -0.15}
+  equippedRotation: {x: 0, y: -4.76, z: 0}
+  iconScale: 1.2
+  equippedScaleMultiplier: 1
